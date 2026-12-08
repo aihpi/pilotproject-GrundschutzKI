@@ -1,0 +1,29 @@
+name: Bug
+description: Create a bug report
+title: "[BUG]"
+labels: ["bug"]
+projects: ["aihpi/10"]
+body:
+  - type: markdown
+    attributes:
+      value: If possible, name this ticket like a commit message title. The title is used for the branch name, and later for the PR and the final squashed commit.
+  - type: textarea
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Current Behavior
+      description: Add screenshots if they help.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How to reproduce
+      description: Specify OS and browser if relevant.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Possible Solution
