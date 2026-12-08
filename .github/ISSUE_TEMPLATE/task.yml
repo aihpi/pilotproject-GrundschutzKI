@@ -1,0 +1,24 @@
+name: Task
+description: Work on a task from a feature
+title: "[TASK]"
+labels: ["new"]
+projects: ["aihpi/10"]
+body:
+  - type: markdown
+    attributes:
+      value: If possible, name this ticket like a commit message title. The title is used for the branch name, and later for the PR and the final squashed commit.
+  - type: input
+    attributes:
+      label: Related to Feature
+      description: URL of the feature issue
+  - type: textarea
+    attributes:
+      label: What we want
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why we want it
+  - type: textarea
+    attributes:
+      label: How to implement and other infos
